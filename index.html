@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1264d8">
+  <title>EL_SADRA | دنیای گیمینگ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">EL</span><span>EL_SADRA</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+  <nav id="nav">
+    <a href="#home">خانه</a><a href="#news">اطلاعیه‌ها</a><a href="#videos">ویدیوها</a>
+    <a href="#gallery">گالری</a><a href="#games">بازی‌ها</a><a href="#support">حمایت مالی</a>
+  </nav>
+  <div class="account-actions">
+    <a class="btn btn-ghost" href="login.html">ورود</a>
+    <a class="btn btn-primary" href="register.html">ثبت‌نام</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-copy">
+      <p class="eyebrow">GAMING • VIDEOS • COMMUNITY</p>
+      <h1>به دنیای <span>EL_SADRA</span> خوش اومدی!</h1>
+      <p class="hero-desc">آخرین ویدیوها، خبرها، تصاویر و بازی‌های سرگرم‌کننده؛ همه در یک جا.</p>
+      <div class="hero-actions"><a class="btn btn-primary btn-large" href="#videos">دیدن ویدیوها</a><a class="btn btn-outline btn-large" href="#games">رفتن به بازی‌ها</a></div>
+    </div>
+    <div class="hero-card">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="controller">🎮</div><div class="hero-card-label">PLAY • CREATE • REPEAT</div>
+      <div class="hero-card-name">EL_SADRA</div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="section-heading"><div><p class="eyebrow">WHAT'S NEW</p><h2>آخرین اطلاعیه‌ها</h2></div><span class="pill">به‌روزرسانی‌ها</span></div>
+    <div class="cards three" id="newsList">
+      <article class="info-card"><span class="card-icon">📢</span><h3>به سایت EL_SADRA خوش آمدید</h3><p>این بخش برای خبرها و اطلاعیه‌های جدید کانال است.</p><small>اطلاعیه نمونه</small></article>
+      <article class="info-card"><span class="card-icon">🛠️</span><h3>سایت در حال توسعه است</h3><p>امکانات جدید به‌مرور به سایت اضافه می‌شوند.</p><small>اطلاعیه نمونه</small></article>
+      <article class="info-card"><span class="card-icon">🎬</span><h3>ویدیوهای تازه</h3><p>لینک ویدیوهای جدید را از پنل مدیریت اضافه کنید.</p><small>اطلاعیه نمونه</small></article>
+    </div>
+  </section>
+
+  <section class="section alt" id="videos">
+    <div class="section-heading"><div><p class="eyebrow">LATEST CONTENT</p><h2>ویدیوهای جدید</h2></div></div>
+    <div class="cards three">
+      <article class="video-card"><div class="video-placeholder">▶</div><h3>ویدیوی اول کانال</h3><p>لینک ویدیو را جایگزین کنید.</p><a class="text-link" href="#" data-placeholder>مشاهده ویدیو ←</a></article>
+      <article class="video-card"><div class="video-placeholder">▶</div><h3>ویدیوی دوم کانال</h3><p>عنوان و توضیحات را تغییر دهید.</p><a class="text-link" href="#" data-placeholder>مشاهده ویدیو ←</a></article>
+      <article class="video-card"><div class="video-placeholder">▶</div><h3>ویدیوی سوم کانال</h3><p>لینک ویدیو را جایگزین کنید.</p><a class="text-link" href="#" data-placeholder>مشاهده ویدیو ←</a></article>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="section-heading"><div><p class="eyebrow">SCREENSHOTS & ART</p><h2>گالری تصاویر</h2></div></div>
+    <div class="gallery-grid"><div class="gallery-tile tile-a">🎮<span>تصویر بازی</span></div><div class="gallery-tile tile-b">🧱<span>Minecraft</span></div><div class="gallery-tile tile-c">🏆<span>لحظه‌های جذاب</span></div><div class="gallery-tile tile-d">💎<span>تامنیل‌ها</span></div></div>
+  </section>
+
+  <section class="section alt" id="games">
+    <div class="section-heading"><div><p class="eyebrow">PLAY IN WEBSITE</p><h2>بازی‌های سایت</h2></div><span class="pill">نسخه آزمایشی</span></div>
+    <div class="game-panel">
+      <div><h3>🎯 حدس عدد</h3><p>یک عدد بین ۱ تا ۲۰ انتخاب شده. حدس بزن!</p><div class="game-controls"><input id="guessInput" type="number" min="1" max="20" placeholder="عدد ۱ تا ۲۰"><button class="btn btn-primary" id="guessBtn">حدس بزن</button></div><p id="gameMessage" class="game-message" aria-live="polite">برای شروع یک عدد وارد کن.</p></div>
+      <div class="game-side">1 — 20</div>
+    </div>
+  </section>
+
+  <section class="section support-section" id="support">
+    <div class="support-box"><div><p class="eyebrow">SUPPORT THE CHANNEL</p><h2>حمایت از EL_SADRA 💙</h2><p>درگاه پرداخت هنوز فعال نشده است. پس از انتخاب سرویس پرداخت و انجام تنظیمات قانونی، این بخش به پرداخت واقعی متصل می‌شود.</p></div><button class="btn btn-primary" id="supportBtn">اطلاعات حمایت مالی</button></div>
+  </section>
+
+  <section class="section social-section">
+    <div class="section-heading"><div><p class="eyebrow">FIND ME ONLINE</p><h2>صفحه‌های من</h2></div></div>
+    <div class="social-links">
+      <a href="#" data-placeholder>آپارات <span>↗</span></a><a href="#" data-placeholder>اینستاگرام <span>↗</span></a><a href="#" data-placeholder>تلگرام <span>↗</span></a><a href="#" data-placeholder>یوتیوب <span>↗</span></a>
+    </div>
+  </section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">EL</span><span>EL_SADRA</span></a><p>ساخته‌شده برای جامعه گیمینگ EL_SADRA</p><small>© <span id="year"></span> EL_SADRA</small></footer>
+<script type="module" src="js/app.js"></script>
+</body></html>
